@@ -1,0 +1,8 @@
+PASS | NC1 equals the starter-code formula | nc_metrics = 0.1804630221, starter = 0.1804630221
+PASS | Perfect collapse gives NC1..NC4 = 0 | NC1 8.1e-17, cos_M 7.5e-11, normCoV 9.7e-11, NC3 1.5e-16, NC4 0.0e+00
+PASS | ANOVA fractions add up to 1 and match brute force | sum of fractions = 1.000000000000, total 153.457914 vs 153.457914
+PASS | approx_rank: energies (9,1,0,0) -> 1 ; (1,1,1,1) -> 4 | [1, 4]
+PASS | Uniform attention: rank 1, entropy 1 | rank 1.0, entropy 1.0000
+PASS | Identity attention: rank 8, entropy 0 | rank 8.0, entropy 0.0000
+PASS | Identical tokens -> rank-1 attention (Lemma 1) | max rank 1.0, second singular value 2.3e-17
+PASS | Token rank of points on a line = 1 ; cosine of identical tokens = 1 | rank 1.0, cos 1.000000

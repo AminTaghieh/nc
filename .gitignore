@@ -1,0 +1,25 @@
+# Datasets (download them as described in README.md)
+data/
+
+# Local files that are not part of the code release
+docs/
+presentation/
+transformer_nc/make_slide_figures.py
+
+# Reference papers and LaTeX output
+*.pdf
+!transformer_nc/figures/*.pdf
+!transformer_nc/runs/*/figures/*.pdf
+build/
+
+# Checkpoints: only the final one of each run is kept in the repository
+transformer_nc/runs/*/models/*
+!transformer_nc/runs/*/models/final.pt
+
+# Python / editors / OS
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

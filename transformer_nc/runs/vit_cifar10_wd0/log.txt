@@ -1,0 +1,81 @@
+============================================================
+Model vit with 6.35 M parameters on cifar10 (50000 train / 10000 test samples)
+{'seed': 0, 'Data': {'dataset-id': 'cifar10', 'data-root': 'D:/project/data', 'batch-size': 128}, 'Model': {'model-type': 'vit', 'num-classes': 10, 'input-channels': 3, 'patch-size': 4, 'dim': 256, 'depth': 8, 'heads': 8, 'mlp-ratio': 4}, 'Optimizer': {'optimizer': 'adamw', 'loss': 'ce', 'lr': 0.001, 'momentum': 0.9, 'weight-decay': 0.0, 'epochs': 200, 'warmup-epochs': 5, 'lr-decay-steps': 3, 'lr-decay': 0.1, 'amp': True}, 'Logging': {'log-epochs': [0, 1, 2, 5, 10, 20, 30, 40, 50, 66, 80, 100, 120, 133, 150, 175, 200], 'print-interval': 5}, 'Measure': {'per-class': 1000, 'rank-per-class': 50, 'viz-classes': [0, 1, 7]}}
+============================================================
+Epoch   1 | lr 2.00e-04 | train loss 1.74610 acc 0.3496 | test loss 1.5136 acc 0.4527 | 0.7 min
+Epoch   5 | lr 1.00e-03 | train loss 1.19740 acc 0.5680 | test loss 1.1950 acc 0.5612 | 3.6 min
+Epoch  10 | lr 1.00e-03 | train loss 1.09561 acc 0.6079 | test loss 1.0989 acc 0.6085 | 7.2 min
+Epoch  15 | lr 1.00e-03 | train loss 1.03405 acc 0.6291 | test loss 1.1068 acc 0.6059 | 10.9 min
+Epoch  20 | lr 1.00e-03 | train loss 0.99107 acc 0.6457 | test loss 1.0550 acc 0.6249 | 14.5 min
+Epoch  25 | lr 1.00e-03 | train loss 0.93600 acc 0.6665 | test loss 0.9973 acc 0.6445 | 18.2 min
+Epoch  30 | lr 1.00e-03 | train loss 0.86512 acc 0.6929 | test loss 1.0086 acc 0.6419 | 21.9 min
+Epoch  35 | lr 1.00e-03 | train loss 0.93529 acc 0.6664 | test loss 0.9885 acc 0.6472 | 25.6 min
+Epoch  40 | lr 1.00e-03 | train loss 0.82806 acc 0.7054 | test loss 0.8953 acc 0.6818 | 29.2 min
+Epoch  45 | lr 1.00e-03 | train loss 0.81655 acc 0.7095 | test loss 0.9550 acc 0.6604 | 33.0 min
+Epoch  50 | lr 1.00e-03 | train loss 0.89207 acc 0.6832 | test loss 1.0267 acc 0.6322 | 36.7 min
+Epoch  55 | lr 1.00e-03 | train loss 0.96415 acc 0.6575 | test loss 1.1323 acc 0.6034 | 40.3 min
+Epoch  60 | lr 1.00e-03 | train loss 0.88292 acc 0.6859 | test loss 1.0024 acc 0.6451 | 43.9 min
+Epoch  65 | lr 1.00e-03 | train loss 0.96996 acc 0.6555 | test loss 1.0092 acc 0.6407 | 47.6 min
+Epoch  70 | lr 1.00e-04 | train loss 0.80049 acc 0.7164 | test loss 0.8984 acc 0.6817 | 51.2 min
+Epoch  75 | lr 1.00e-04 | train loss 0.73309 acc 0.7399 | test loss 0.8617 acc 0.6926 | 54.5 min
+Epoch  80 | lr 1.00e-04 | train loss 0.69335 acc 0.7550 | test loss 0.8526 acc 0.6984 | 57.8 min
+Epoch  85 | lr 1.00e-04 | train loss 0.66166 acc 0.7668 | test loss 0.8436 acc 0.7036 | 61.0 min
+Epoch  90 | lr 1.00e-04 | train loss 0.63778 acc 0.7743 | test loss 0.8498 acc 0.7047 | 64.3 min
+Epoch  95 | lr 1.00e-04 | train loss 0.62308 acc 0.7790 | test loss 0.8461 acc 0.7114 | 67.6 min
+Epoch 100 | lr 1.00e-04 | train loss 0.59766 acc 0.7899 | test loss 0.8303 acc 0.7108 | 70.8 min
+Epoch 105 | lr 1.00e-04 | train loss 0.57453 acc 0.7966 | test loss 0.8305 acc 0.7149 | 74.1 min
+Epoch 110 | lr 1.00e-04 | train loss 0.55803 acc 0.8037 | test loss 0.8311 acc 0.7168 | 77.4 min
+Epoch 115 | lr 1.00e-04 | train loss 0.54047 acc 0.8093 | test loss 0.8356 acc 0.7164 | 80.6 min
+Epoch 120 | lr 1.00e-04 | train loss 0.52097 acc 0.8168 | test loss 0.8436 acc 0.7184 | 83.9 min
+Epoch 125 | lr 1.00e-04 | train loss 0.53163 acc 0.8124 | test loss 0.8460 acc 0.7151 | 87.1 min
+Epoch 130 | lr 1.00e-04 | train loss 0.49516 acc 0.8243 | test loss 0.8508 acc 0.7181 | 90.4 min
+Epoch 135 | lr 1.00e-05 | train loss 0.47380 acc 0.8325 | test loss 0.8468 acc 0.7217 | 93.7 min
+Epoch 140 | lr 1.00e-05 | train loss 0.45966 acc 0.8396 | test loss 0.8462 acc 0.7199 | 97.4 min
+Epoch 145 | lr 1.00e-05 | train loss 0.45144 acc 0.8421 | test loss 0.8471 acc 0.7229 | 101.5 min
+Epoch 150 | lr 1.00e-05 | train loss 0.44284 acc 0.8468 | test loss 0.8512 acc 0.7211 | 105.6 min
+Epoch 155 | lr 1.00e-05 | train loss 0.43485 acc 0.8504 | test loss 0.8559 acc 0.7203 | 109.7 min
+Epoch 160 | lr 1.00e-05 | train loss 0.42967 acc 0.8517 | test loss 0.8583 acc 0.7198 | 113.8 min
+Epoch 165 | lr 1.00e-05 | train loss 0.42410 acc 0.8540 | test loss 0.8618 acc 0.7196 | 117.9 min
+Epoch 170 | lr 1.00e-05 | train loss 0.41827 acc 0.8570 | test loss 0.8632 acc 0.7200 | 122.0 min
+Epoch 175 | lr 1.00e-05 | train loss 0.41328 acc 0.8579 | test loss 0.8677 acc 0.7187 | 126.1 min
+Epoch 180 | lr 1.00e-05 | train loss 0.40573 acc 0.8616 | test loss 0.8709 acc 0.7205 | 130.2 min
+Epoch 185 | lr 1.00e-05 | train loss 0.40086 acc 0.8630 | test loss 0.8766 acc 0.7190 | 134.3 min
+Epoch 190 | lr 1.00e-05 | train loss 0.39516 acc 0.8664 | test loss 0.8802 acc 0.7195 | 138.4 min
+Epoch 195 | lr 1.00e-05 | train loss 0.39142 acc 0.8673 | test loss 0.8838 acc 0.7192 | 142.5 min
+Epoch 200 | lr 1.00e-05 | train loss 0.39183 acc 0.8663 | test loss 0.8876 acc 0.7203 | 146.6 min
+Done. Final train acc 0.8663, test acc 0.7203, total 146.6 min
+Measuring epoch 0
+   NC1 1238 | NC2 0.566 0.620 | NC3 2.0009 | NC4 0.9698 | train acc 0.1074 | test acc 0.1079
+Measuring epoch 1
+   NC1 325.5 | NC2 0.248 0.619 | NC3 0.6255 | NC4 0.2806 | train acc 0.4541 | test acc 0.4527
+Measuring epoch 2
+   NC1 119.6 | NC2 0.236 0.578 | NC3 0.4148 | NC4 0.2220 | train acc 0.5340 | test acc 0.5165
+Measuring epoch 5
+   NC1 59.74 | NC2 0.216 0.452 | NC3 0.3134 | NC4 0.2087 | train acc 0.5881 | test acc 0.5612
+Measuring epoch 10
+   NC1 57.04 | NC2 0.221 0.454 | NC3 0.3191 | NC4 0.1800 | train acc 0.6277 | test acc 0.6085
+Measuring epoch 20
+   NC1 53.13 | NC2 0.207 0.491 | NC3 0.4959 | NC4 0.2309 | train acc 0.6454 | test acc 0.6249
+Measuring epoch 30
+   NC1 38.76 | NC2 0.203 0.484 | NC3 0.5246 | NC4 0.2518 | train acc 0.6759 | test acc 0.6419
+Measuring epoch 40
+   NC1 33.17 | NC2 0.200 0.452 | NC3 0.5311 | NC4 0.2230 | train acc 0.7254 | test acc 0.6818
+Measuring epoch 50
+   NC1 46.76 | NC2 0.218 0.540 | NC3 0.6561 | NC4 0.2929 | train acc 0.6638 | test acc 0.6322
+Measuring epoch 66
+   NC1 67.45 | NC2 0.234 0.449 | NC3 0.5940 | NC4 0.3178 | train acc 0.6286 | test acc 0.6037
+Measuring epoch 80
+   NC1 30.88 | NC2 0.198 0.444 | NC3 0.5117 | NC4 0.2311 | train acc 0.7589 | test acc 0.6984
+Measuring epoch 100
+   NC1 27.07 | NC2 0.191 0.443 | NC3 0.5187 | NC4 0.2232 | train acc 0.7925 | test acc 0.7108
+Measuring epoch 120
+   NC1 24.7 | NC2 0.196 0.458 | NC3 0.5435 | NC4 0.2263 | train acc 0.8206 | test acc 0.7184
+Measuring epoch 133
+   NC1 24.81 | NC2 0.191 0.446 | NC3 0.5498 | NC4 0.2292 | train acc 0.8285 | test acc 0.7192
+Measuring epoch 150
+   NC1 23.41 | NC2 0.191 0.443 | NC3 0.5422 | NC4 0.2265 | train acc 0.8483 | test acc 0.7211
+Measuring epoch 175
+   NC1 22.64 | NC2 0.189 0.440 | NC3 0.5364 | NC4 0.2213 | train acc 0.8610 | test acc 0.7187
+Measuring epoch 200
+   NC1 22.1 | NC2 0.188 0.439 | NC3 0.5316 | NC4 0.2196 | train acc 0.8700 | test acc 0.7203
+Measurements saved in runs/vit_cifar10_wd0\measurements

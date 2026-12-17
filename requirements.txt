@@ -1,0 +1,9 @@
+# Tested with Python 3.10 and the versions below.
+# Install PyTorch for your CUDA version first, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.1
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+pyyaml>=6.0
+scipy>=1.10        # only used by test_metrics.py (comparison with the starter code)

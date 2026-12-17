@@ -1,0 +1,35 @@
+# Text transformer on AG News  (main experiment for text)
+seed: 0
+Data:
+  dataset-id: agnews
+  data-root: ../data      # folder containing cifar10/ and ag_news/ (relative to transformer_nc/)
+  batch-size: 128
+  max-len: 64          # T: headlines are cut / padded to 64 words
+  vocab-size: 20000
+Model:
+  model-type: text-transformer
+  num-classes: 4
+  max-len: 64
+  vocab-size: 20000
+  dim: 256
+  depth: 8
+  heads: 8
+  mlp-ratio: 4
+Optimizer:
+  optimizer: adamw
+  loss: ce
+  lr: 0.001
+  momentum: 0.9
+  weight-decay: 0.1
+  epochs: 200
+  warmup-epochs: 5
+  lr-decay-steps: 3
+  lr-decay: 0.1
+  amp: true
+Logging:
+  log-epochs: [0, 1, 2, 5, 10, 20, 30, 40, 50, 66, 80, 100, 120, 133, 150, 175, 200]
+  print-interval: 5
+Measure:
+  per-class: 2500      # 10,000 headlines
+  rank-per-class: 125  # 500 headlines
+  viz-classes: [0, 1, 2]
